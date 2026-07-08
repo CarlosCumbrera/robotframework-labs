@@ -1,0 +1,18 @@
+--name Suites
+--suite Suites.Api.06 Api Tests
+--variable CALLER_ID:22d00c7204e240019308e84cfdb3ff34
+--variable PABOTLIBURI:127.0.0.1:8270
+--variable PABOTEXECUTIONPOOLID:1
+--variable PABOTISLASTEXECUTIONINPOOL:0
+--variable PABOTNUMBEROFPROCESSES:2
+--variable PABOTQUEUEINDEX:0
+--variable PABOTLASTLEVEL:Suites.Api
+--outputdir resultados\pabot_results\0
+--output output.xml
+--log NONE
+--report NONE
+--xunit NONE
+--consolecolors off
+--consolemarkers off
+api
+ui
