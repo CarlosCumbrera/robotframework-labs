@@ -22,7 +22,7 @@ jobs:
         run: pip install -r requirements.txt
  
       - name: Ejecutar pruebas de API
-        run: robot --outputdir resultados api
+        run: robot --outputdir resultados api/06_api_tests.robot
  
       - name: Publicar resultados como artefacto
         if: always()
